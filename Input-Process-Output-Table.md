@@ -1,5 +1,3 @@
-#Input Process Output Table
-
 <table>
 <tr>
 <td><b>Input</b></td>
