@@ -68,26 +68,27 @@ Since this is a larger project, consider splitting up the responsibilities so ev
 
 **Project Management:** Making sure all items are completed on time, and no important pieces are missing
 
-Application Design: Building the fundamental programmatic pages
+**Application Design:** Building the fundamental programmatic pages
 
-Page/Data Architecture: Determine the  pages & data required for the app 
+**Page/Data Architecture:** Determine the  pages & data required for the app 
 
-Early/Middle/Late Roles: The roles identified above can be distributed so work is done effectively at every stage of the project.  We'll define early/middle/late as the following:
+**Early/Middle/Late Roles:** The roles identified above can be distributed so work is done effectively at every stage of the project.  We'll define early/middle/late as the following:
 
-Early: Before code has been written.  Research, visual and db design, experimentation, goal setting and algorithms can be the early focus
+**Early:** Before code has been written.  Research, visual and db design, experimentation, goal setting and algorithms can be the early focus
 
-Middle: Everyone should be coding - hopefully in different areas of the app
+**Middle:** Everyone should be coding - hopefully in different areas of the app
 
-Late: Developers can code review each other's work, and perform testing and documentation
+**Late:** Developers can code review each other's work, and perform testing and documentation
 
-Example Division of Work: Below we'll take a 3 person team and identify some roles designed to occupy each team member during early, late & middle stages of a project:
+**Example Division of Work:** Below we'll take a 3 person team and identify some roles designed to occupy each team member during early, late & middle stages of a project:
 
-Member #1: Early - Visual Design, Project Management Late - Testing, Documentation
+**Member #1:** Early - Visual Design, Project Management Late - Testing, Documentation
 
-Member #2: Early - DB Design, App Design Late - Project Management, Code Review
+**Member #2:** Early - DB Design, App Design Late - Project Management, Code Review
 
-Member #3: Early - Research, Repo Management Late - Code Review, Repo Management
-All members code in middle stage: The middle stage is not mentioned above as all team members would be coding at that stage.
+**Member #3:** Early - Research, Repo Management Late - Code Review, Repo Management
+
+**All members code in middle stage:** The middle stage is not mentioned above as all team members would be coding at that stage.
 
 **Extra Credit:** You can gain up to 30 points extra credit in building the capability to add feed data through an administrative interface.  The best starting point for this piece is the demo_add.php page in the demo folder.
 
